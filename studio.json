@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "La Templanza Tattoo",
+    "tagline": "Tattoo Art · Antequera",
+    "city": "Antequera",
+    "neighborhood": "Centro",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "LA TEMPLANZA TATTOO — Estudio de Tatuajes en Antequera, Málaga",
+    "description": "Estudio de tatuajes La Templanza Tattoo Art en Antequera (Málaga). Especialistas en Realismo, Blackwork, Japonés, Color y Fine Line bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34645050899",
+    "phone_display": "+34 645 05 08 99",
+    "instagram_handle": "latemplanza_tattooart",
+    "instagram_url": "https://www.instagram.com/latemplanza_tattooart?igshid=YmMyMTA2M2Y%3D",
+    "address": "Calle Lucena, 54 · 29200 Antequera, Málaga",
+    "schedule": "Lunes a Viernes · 10:00–13:30 y 16:30–20:30",
+    "maps_query": "La Templanza Tattoo Art, Calle Lucena 54, Antequera, Málaga",
+    "whatsapp_default_msg": "Hola La Templanza Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "La Templanza Tattoo Art",
+    "legal_address": "Calle Lucena, 54, 29200 Antequera, Málaga, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.png"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Tatuaje estilo japonés en negro y gris de pez koi con flores de cerezo en brazo",
+        "title": "Koi & Sakura",
+        "category": "blackwork",
+        "artist": "Sr. Know",
+        "style_label": "Japonés · Black & Grey",
+        "year": "2025",
+        "caption": "JAPONÉS / SR. KNOW · HOMBRO · SESIÓN DE 4 HORAS — PEZ KOI Y FLORES DE CEREZO EN NEGRO Y GRIS"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje de realismo en blanco y negro de ojo, rosa y filigrana ornamental en antebrazo",
+        "title": "Mirada y rosa",
+        "category": "realismo",
+        "artist": "Sr. Know",
+        "style_label": "Realismo · Antebrazo",
+        "year": "2025",
+        "caption": "REALISMO / SR. KNOW · ANTEBRAZO · SESIÓN DE 5 HORAS — OJO REALISTA, ROSA Y FILIGRANA"
+      },
+      {
+        "image": "assets/images/tattoo-05.jpg",
+        "alt": "Tatuaje de realismo en negro y gris de retrato del Joker con tipografía HAHAHA en brazo",
+        "title": "Joker HAHAHA",
+        "category": "realismo",
+        "artist": "Sr. Know",
+        "style_label": "Realismo · Manga",
+        "year": "2025",
+        "caption": "REALISMO / SR. KNOW · BRAZO COMPLETO · SESIÓN DE 6 HORAS — RETRATO EN ALTO CONTRASTE"
+      },
+      {
+        "image": "assets/images/tattoo-07.jpg",
+        "alt": "Tatuaje a color de Mazinger Z con leyenda 1972 en gemelo",
+        "title": "Mazinger Z 1972",
+        "category": "oldschool",
+        "artist": "Sr. Know",
+        "style_label": "Color · Neotradicional",
+        "year": "2024",
+        "caption": "COLOR / SR. KNOW · GEMELO · SESIÓN DE 4 HORAS — MAZINGER Z LA LEYENDA 1972"
+      },
+      {
+        "image": "assets/images/tattoo-09.jpg",
+        "alt": "Tatuaje ilustrativo en negro y gris de pájaro posado en rama con hojas en hombro",
+        "title": "Gorrión en rama",
+        "category": "fineline",
+        "artist": "Sr. Know",
+        "style_label": "Blackwork · Ilustrativo",
+        "year": "2024",
+        "caption": "BLACKWORK / SR. KNOW · HOMBRO · SESIÓN DE 3 HORAS — TRAZO BOTÁNICO Y SOMBREADO SUAVE"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Artista residente · Fundador",
+    "name": "Sr. Know",
+    "specialty": "Realismo, Black & Grey y Diseños Personalizados",
+    "image": "assets/images/artist-srknow.png",
+    "alt": "Sr. Know, tatuador residente en La Templanza Tattoo Art, Antequera"
+  },
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje en abdomen de arquitectura gótica cubriendo rostro femenino con ornamentos barrocos",
+        "tab_title": "Catedral y rostro",
+        "tab_subtitle": "Realismo · Sr. Know",
+        "stage_title": "Velo gótico en abdomen",
+        "desc": "Composición simétrica de gran formato adaptada al torso, combinando arquitectura gótica en puntillismo fino con sombreado realista y volutas barrocas.",
+        "artist": "Sr. Know",
+        "zone": "Abdomen",
+        "duration": "7 horas · 1 sesión",
+        "style": "Realismo & Blackwork"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje de máscara Hannya japonesa con flores en negro y gris en brazo",
+        "tab_title": "Máscara Hannya",
+        "tab_subtitle": "Japonés · Sr. Know",
+        "stage_title": "Hannya y peonía en brazo",
+        "desc": "Interpretación en negro y gris con textura de grabado y degradados suaves para dar profundidad a los volúmenes de la máscara tradicional japonesa.",
+        "artist": "Sr. Know",
+        "zone": "Brazo superior",
+        "duration": "5 horas · 1 sesión",
+        "style": "Japonés Black & Grey"
+      },
+      {
+        "image": "assets/images/tattoo-06.jpg",
+        "alt": "Tatuaje de realismo de Pennywise y calaveras en dorso de la mano",
+        "tab_title": "Pennywise en mano",
+        "tab_subtitle": "Realismo · Sr. Know",
+        "stage_title": "Pennywise y cráneos en mano",
+        "desc": "Retrato de terror ejecutado sobre una zona exigente como el dorso de la mano, aprovechando los tonos medios y la anatomía de los nudillos.",
+        "artist": "Sr. Know",
+        "zone": "Dorso de la mano",
+        "duration": "4 horas · 1 sesión",
+        "style": "Realismo Black & Grey"
+      },
+      {
+        "image": "assets/images/tattoo-08.jpg",
+        "alt": "Tatuaje realista de ojo de reptil y escamas en cara interna del bíceps",
+        "tab_title": "Ojo de reptil",
+        "tab_subtitle": "Realismo · Sr. Know",
+        "stage_title": "Ojo de dragón y escamas",
+        "desc": "Textura hiperrealista de escamas y pupila vertical adaptada al movimiento del bíceps interno, trabajando brillos en negativo sobre la propia piel.",
+        "artist": "Sr. Know",
+        "zone": "Bíceps interno",
+        "duration": "4,5 horas · 1 sesión",
+        "style": "Realismo"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato cercano, la higiene de las cabinas y el acabado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Un estudio con muchísimo arte y personalidad. Desde que entras te sientes cómodo y escuchado.\"",
+        "detail": "Raúl diseñó la pieza exactamente como la imaginaba, cuidando cada sombra y explicando todo el proceso.",
+        "author": "Alejandro Morales",
+        "initials": "AM",
+        "style": "Realismo"
+      },
+      {
+        "quote": "\"Precisión brutal y trato muy cercano. Se nota la experiencia y el mimo por cada detalle.\"",
+        "detail": "Todo el material estéril abierto delante de mí y una curación impecable siguiendo sus indicaciones.",
+        "author": "Lucía Carmona",
+        "initials": "LC",
+        "style": "Blackwork"
+      },
+      {
+        "quote": "\"Vine a Antequera expresamente para tatuarme con Sr. Know y superó cualquier expectativa.\"",
+        "detail": "Línea sólida, sombras limpias y cero prisas en cabina. Repetiré sin dudarlo para mi próximo proyecto.",
+        "author": "Javier Velasco",
+        "initials": "JV",
+        "style": "Japonés"
+      },
+      {
+        "quote": "\"Era mi primer tatuaje grande y me transmitió muchísima tranquilidad desde la primera consulta.\"",
+        "detail": "Presupuesto claro por WhatsApp y un resultado final espectacular incluso meses después de curar.",
+        "author": "Marta Jiménez",
+        "initials": "MJ",
+        "style": "Fine Line"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la señal para reservar cita?",
+      "answer": "Para bloquear día y cabina solicitamos una señal que se descuenta íntegramente del precio final del tatuaje. Si necesitas mover la cita, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar colocamos un parche protector transpirable o film según la pieza y te explicamos la rutina completa: lavado con jabón neutro, hidratación ligera, evitar sol directo, piscina o mar durante 15 días y no rascar."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión."
+    },
+    {
+      "question": "¿Realizáis diseños personalizados?",
+      "answer": "Sí. Trabajamos cada pieza a medida según tu idea, la anatomía de la zona y el estilo que mejor envejezca en tu piel. Escríbenos por WhatsApp con tus referencias y tamaño aproximado."
+    },
+    {
+      "question": "¿Dónde está ubicado el estudio?",
+      "answer": "Nos encontrarás en Calle Lucena, 54 (bajo local), en pleno centro de Antequera (Málaga). Atendemos con cita previa de lunes a viernes."
+    }
+  ],
+  "triage": {
+    "styles": ["Realismo", "Blackwork", "Japonés", "Color", "Fine Line", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (10:00–13:30)", "default": false },
+      { "label": "Tarde", "value": "Tarde (16:30–20:30)", "default": false }
+    ]
+  }
+}

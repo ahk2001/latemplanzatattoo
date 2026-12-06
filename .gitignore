@@ -1,0 +1,11 @@
+# Notas internas e originais pesados (mantidos apenas localmente)
+info.txt
+assets/images/*.png
+assets/images/*.jpg
+assets/images/*.jpeg
+
+# Vercel / OS / Editor
+.vercel
+.DS_Store
+Thumbs.db
+*.log
