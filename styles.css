@@ -128,7 +128,7 @@ body.is-preloading {
 .preloader-bar {
   width: 100%;
   height: 100%;
-  background-color: var(--text-primary);
+  background-color: var(--accent-bg);
   transform-origin: left;
   transform: scaleX(0);
   transition: transform 0.25s ease-out;
@@ -718,7 +718,7 @@ button {
 
 .nav-link:hover,
 .nav-link.is-active {
-  color: var(--text-primary);
+  color: var(--tone-cream);
 }
 
 .nav-link::after {
@@ -728,7 +728,7 @@ button {
   right: 0;
   bottom: -4px;
   height: 1px;
-  background-color: var(--text-primary);
+  background-color: var(--accent-bg);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform var(--duration-ui) var(--ease-editorial);
@@ -992,19 +992,19 @@ html.is-safari .hero-layer-echo {
 
 .hero-eyebrow-minimal {
   margin: 0;
-  color: var(--text-secondary);
+  color: var(--tone-peach);
 }
 
 .hero-minimal-cta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--text-primary);
+  color: var(--tone-cream);
   transition: color var(--duration-ui) var(--ease-editorial), transform var(--duration-ui) var(--ease-editorial);
 }
 
 .hero-minimal-cta:hover {
-  color: var(--text-secondary);
+  color: var(--accent-bg);
   transform: translateX(2px);
 }
 
@@ -1346,7 +1346,7 @@ html.is-safari .tattoo-band-bg img {
   font-weight: 500;
   line-height: 1.18;
   letter-spacing: -0.02em;
-  color: #FFFFFF;
+  color: var(--tone-cream);
 }
 
 .tattoo-band-media {
@@ -1380,8 +1380,8 @@ html.is-safari .tattoo-band-bg img {
   left: 50%;
   transform: translate(-50%, -44%);
   padding: 6px 14px;
-  background-color: #EAEAEA;
-  color: #0A0A0A;
+  background-color: var(--accent-bg);
+  color: var(--accent-text);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -1403,7 +1403,7 @@ html.is-safari .tattoo-band-bg img {
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.04em;
-  color: rgba(245, 245, 245, 0.85);
+  color: var(--tone-peach);
 }
 
 .tattoo-band-caption {
@@ -1417,7 +1417,7 @@ html.is-safari .tattoo-band-bg img {
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(245, 245, 245, 0.74);
+  color: rgba(227, 215, 197, 0.78);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1668,14 +1668,14 @@ html.is-safari .tattoo-band-bg img {
   font-weight: 700;
   letter-spacing: -0.025em;
   text-transform: uppercase;
-  color: #FFFFFF;
+  color: var(--tone-cream);
 }
 
 .artist-fullscreen-role {
   margin: 0;
   font-size: 15px;
   font-weight: 500;
-  color: rgba(245, 245, 245, 0.78);
+  color: var(--tone-peach);
 }
 
 @media (min-width: 768px) {
@@ -1820,7 +1820,7 @@ html.is-safari .tattoo-band-bg img {
 .showcase-stage {
   display: none;
   background-color: var(--bg-secondary);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid rgba(98, 182, 196, 0.22);
   flex-direction: column;
 }
 
@@ -2338,6 +2338,10 @@ html.is-safari .review-card {
   border-bottom: 1px solid var(--border-subtle);
 }
 
+.contact-meta-row .text-secondary {
+  color: var(--tone-peach);
+}
+
 .site-footer {
   position: relative;
   z-index: 2;
@@ -2372,6 +2376,11 @@ html.is-safari .review-card {
   border: 0;
   padding: 0;
   cursor: pointer;
+  transition: color var(--duration-ui) var(--ease-editorial);
+}
+
+.btn-link:hover {
+  color: var(--accent-bg);
 }
 
 /* ==========================================================================
