@@ -1810,11 +1810,24 @@ html.is-safari .tattoo-band-bg img {
   font-family: var(--font-display);
   font-size: 16px;
   font-weight: 700;
-  color: var(--text-secondary);
+  color: var(--accent-bg);
+  transition: filter var(--duration-ui) var(--ease-editorial);
+}
+
+.showcase-item:nth-child(2) .showcase-index {
+  color: var(--tone-peach);
+}
+
+.showcase-item:nth-child(3) .showcase-index {
+  color: var(--tone-coral);
+}
+
+.showcase-item:nth-child(4) .showcase-index {
+  color: var(--tone-cream);
 }
 
 .showcase-item.is-active .showcase-index {
-  color: var(--accent-bg);
+  filter: brightness(1.12);
 }
 
 .showcase-stage {
