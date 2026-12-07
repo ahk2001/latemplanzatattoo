@@ -4,19 +4,22 @@
    ========================================================================== */
 
 :root {
-  /* Palette */
-  --bg-primary: #0A0A0A;
-  --bg-secondary: #141414;
-  --text-primary: #F5F5F5;
-  --text-secondary: #A3A3A3;
-  --accent-bg: #E5E5E5;
-  --accent-hover: #FFFFFF;
-  --accent-active: #CCCCCC;
-  --accent-text: #0A0A0A;
+  /* Palette — La Templanza (extraída da arte da home, tons sólidos levemente pastel) */
+  --bg-primary: #0B0A09;
+  --bg-secondary: #151311;
+  --text-primary: #EFE8DD;
+  --text-secondary: #B5AA9B;
+  --accent-bg: #62B6C4;
+  --accent-hover: #7AC7D4;
+  --accent-active: #4FA1AF;
+  --accent-text: #0B0A09;
+  --tone-peach: #D69F78;
+  --tone-coral: #C95B50;
+  --tone-cream: #E3D7C5;
   --whatsapp-green: #25D366;
-  --border-subtle: #262626;
-  --border-strong: #404040;
-  --overlay-backdrop: rgba(10, 10, 10, 0.94);
+  --border-subtle: #2A2622;
+  --border-strong: #4A433B;
+  --overlay-backdrop: rgba(11, 10, 9, 0.94);
 
   /* Hero Responsive Backgrounds & Vignette */
   --hero-bg-image: url('assets/images/homemobile.webp');
@@ -341,7 +344,7 @@ button {
 .eyebrow {
   display: inline-block;
   margin-bottom: 12px;
-  color: var(--text-secondary);
+  color: var(--tone-peach);
 }
 
 /* ==========================================================================
@@ -1252,7 +1255,7 @@ html.is-safari .hero-layer-echo {
 }
 
 .works-statement span {
-  color: var(--text-secondary);
+  color: var(--tone-peach);
 }
 
 .works-filter-bar {
@@ -1811,7 +1814,7 @@ html.is-safari .tattoo-band-bg img {
 }
 
 .showcase-item.is-active .showcase-index {
-  color: var(--text-primary);
+  color: var(--accent-bg);
 }
 
 .showcase-stage {
@@ -2196,7 +2199,7 @@ html.is-safari .review-card {
   gap: 5px;
   font-size: 16px;
   line-height: 1;
-  color: #E05A47;
+  color: var(--tone-coral);
   transition: transform 0.35s var(--ease-editorial), filter 0.35s var(--ease-editorial);
 }
 
@@ -2234,18 +2237,18 @@ html.is-safari .review-card {
   width: 40px;
   height: 40px;
   flex-shrink: 0;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(214, 159, 120, 0.14);
+  border: 1px solid rgba(214, 159, 120, 0.34);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
-  color: #FFFFFF;
+  color: var(--tone-cream);
   transition: border-color 0.35s var(--ease-editorial), background-color 0.35s var(--ease-editorial);
 }
 
 .review-card:hover .review-avatar {
-  border-color: rgba(255, 255, 255, 0.36);
-  background: rgba(255, 255, 255, 0.14);
+  border-color: var(--tone-peach);
+  background: rgba(214, 159, 120, 0.24);
 }
 
 .review-author-meta {
@@ -2291,6 +2294,7 @@ html.is-safari .review-card {
 
 .faq-trigger[aria-expanded="true"] .faq-icon {
   transform: rotate(45deg);
+  color: var(--accent-bg);
 }
 
 .faq-panel {
