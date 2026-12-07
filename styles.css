@@ -1346,7 +1346,20 @@ html.is-safari .tattoo-band-bg img {
   font-weight: 500;
   line-height: 1.18;
   letter-spacing: -0.02em;
-  color: var(--tone-cream);
+  color: var(--accent-bg);
+}
+
+.tattoo-band:nth-child(2) .tattoo-band-title,
+.tattoo-band:nth-child(5) .tattoo-band-title {
+  color: var(--tone-peach);
+}
+
+.tattoo-band:nth-child(3) .tattoo-band-title {
+  color: var(--tone-coral);
+}
+
+.tattoo-band:nth-child(4) .tattoo-band-title {
+  color: var(--accent-bg);
 }
 
 .tattoo-band-media {
