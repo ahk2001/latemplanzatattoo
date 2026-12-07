@@ -2237,18 +2237,33 @@ html.is-safari .review-card {
   width: 40px;
   height: 40px;
   flex-shrink: 0;
-  background: rgba(214, 159, 120, 0.14);
-  border: 1px solid rgba(214, 159, 120, 0.34);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-bg);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.06em;
-  color: var(--tone-cream);
-  transition: border-color 0.35s var(--ease-editorial), background-color 0.35s var(--ease-editorial);
+  color: var(--accent-text);
+  transition: transform 0.35s var(--ease-editorial), filter 0.35s var(--ease-editorial);
+}
+
+.review-card:nth-child(2) .review-avatar {
+  background: var(--tone-peach);
+  border-color: var(--tone-peach);
+}
+
+.review-card:nth-child(3) .review-avatar {
+  background: var(--tone-coral);
+  border-color: var(--tone-coral);
+}
+
+.review-card:nth-child(4) .review-avatar {
+  background: var(--tone-cream);
+  border-color: var(--tone-cream);
 }
 
 .review-card:hover .review-avatar {
-  border-color: var(--tone-peach);
-  background: rgba(214, 159, 120, 0.24);
+  filter: brightness(1.08);
+  transform: scale(1.04);
 }
 
 .review-author-meta {
